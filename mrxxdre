@@ -45,10 +45,11 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 https://raw.githubusercontent.com/Cutsiffa/pl/refs/heads/main/Loc/Tr7.m3u8
 
 #EXTINF:-1 tvg-id="SCTV.Id" tvg-logo="https://i.pinimg.com/236x/3c/bc/56/3cbc565c444cca121ef3bff1bb0a53d0.jpg" group-title="1. 🔴⚪NASIONAL",9.SCTV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
-#EXTVLCOPT:http-origin=https://m.vidio.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio123.mikrofast.web.id/vidio/204/index.mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://ck-pidio-auto.shiokambing75.workers.dev/
+https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=204
 https://raw.githubusercontent.com/Cutsiffa/pl/refs/heads/main/Loc/Sct.m3u8
 
 #EXTINF:-1 tvg-id="SCTV.Id" tvg-logo="https://i.pinimg.com/236x/3c/bc/56/3cbc565c444cca121ef3bff1bb0a53d0.jpg" group-title="1. 🔴⚪NASIONAL",10.SCTV SD
@@ -1571,22 +1572,6 @@ https://ls-mp02stg.eo-edgefunctions7.com/out/v1/cc0fc82e76cb4e0093e81695284af443
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/vplus/vplusid.mpd?url=EG_d2tjypxxy769fn&id=e930be336fed49e6b26a7554e113f7a4&ch=000115&type=drm
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/63c0da12bb4d48afbaf053f51dff2353/index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/b2/7f/8b/b27f8ba87d49329044389c6c0c503ae4.jpg" group-title="12. ☆INDO EVEN", BRI 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://raw.githubusercontent.com/tipikita/In/refs/heads/main/Bri1.m3u8
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/b2/7f/8b/b27f8ba87d49329044389c6c0c503ae4.jpg" group-title="12. ☆INDO EVEN", BRI 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-origin=https://www.rbtv77.com
-#EXTVLCOPT:http-referrer=https://teagan01bp.mvksstick9uq6cprotection.cfd/
-#EXTVLCOPT:http-header=Referer: https://teagan01bp.mvksstick9uq6cprotection.cfd/
-https://raw.githubusercontent.com/tipikita/In/refs/heads/main/Bri2.m3u8
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/b2/7f/8b/b27f8ba87d49329044389c6c0c503ae4.jpg" group-title="12. ☆INDO EVEN", BRI 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-M127F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
-http://sansatplus.net:88/02000406070996/1899319467/694349
-
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/b2/7f/8b/b27f8ba87d49329044389c6c0c503ae4.jpg" group-title="12. ☆INDO EVEN", EVEN LIVE ONLY 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -2030,142 +2015,161 @@ https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Le/Ch9.m3u8
 
 #EXTINF:-1 group-logo="https://i.pinimg.com/236x/ba/3d/f5/ba3df5a315a357e0db3b4746de24b390.jpg" group-title="MOVIE SATURDAY"
 
-#EXTINF:-1 type="movie" tvg-logo="https://malang.disway.id/upload/ad59c8f11d5eb0a8d1bfef3b51901906.jpeg" group-title="HOROR INDO PT3", SEKAWAN GUNUNG KLAWIH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDsekawanLimo2.m3u8
-
-#EXTINF:-1 type="movie" tvg-logo="https://assets.pikiran-rakyat.com/crop/0x0:0x0/720x0/webp/photo/2026/04/13/3257753829.jpg" group-title="HOROR INDO PT3", WARUNG POCONG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDwarung-pocong1.m3u8
-
-#EXTINF:-1 type="movie" tvg-logo="https://i.ytimg.com/vi/if0iklBAvnY/hq720.jpg" group-title="HOROR INDO PT3", TUMBAL PROYEK
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDtumbalProyek.m3u8
-
-#EXTINF:-1 type="movie" tvg-logo="https://i.ytimg.com/vi/2ZSsI4JTHVw/maxresdefault.jpg" group-title="HOROR INDO PT3", PETAKA GUNUNG WELIRANG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDpetakaGunungWelirang.m3u8
-
-
-#EXTINF:-1 type="movie" tvg-logo="https://indopop.id/storage/gambar/Film%20Tumbal%20Darah%20101020251.png" group-title="HOROR INDO PT3", TUMBAL DARAH
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDtumbalDarah.m3u8
-
-#EXTINF:-1 type="movie" tvg-logo="https://i.ytimg.com/vi/r1vFLhQ-bNY/maxresdefault.jpg" group-title="HOROR INDO PT3", KHADAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDkhadam.m3u8
-
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVNSz4NF2PSOoMhKWJZZmXst-UWD9mjFtOLPIJTj5IOw&s=10" group-title="MOVIE SATURDAY", dog day evening 2026
+https://rnzt2t4xvku08.streamnovexa.xyz/IhRtNEyo46AU6BsV/hls3/01/08845/bek1one1y0xz_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuxNtn5Kq3bWYIsibatf2x4RWts1MtedEVn5fLUj-1OA&s=10" group-title="PRISON MOVIE", the ambush 2021
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv1.m3u8
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdervFL3_7iOL0hG2CkcXI99I-ESYe8gK8DX89Nmo6rw&s=10" group-title="MOVIE SATURDAY", fjord 2026
+https://wpvsahsvl0yo.streamqorvex.biz/Qt9MDOYehjgb/hls3/01/08827/9lkjykx1lh97_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTt9KENulPTyb9CGmjxZSzWtYfFZ0uHfIiuBQY7OR7vw&s=10" group-title="PRISON MOVIE", shoot caller 2017
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv2.m3u8
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD9aCzgnMAhG3DXzi9VIkGpRSymTT6D70ieghe9RBUjA&s" group-title="MOVIE SATURDAY", the journe to gyoung jo 2026
+https://dd2stliwt0bc.mediaveltrino.online/Qt9MDOYehjgb/hls3/01/08827/qj93fuvs6539_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpdLTy-qwflJ9blaW5kims3U8_PQoiJbMyxLLTaU30Yg&s=10" group-title="PRISON MOVIE", starred up 2013
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv3.m3u8
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc-HX_4y_OBiO3poOcbS3YXr6YTsoMAGUnHzUGG37WmA&s" group-title="MOVIE SATURDAY", the night driver 2026
+https://m5qqjwpatpzb.videolunetra.online/sosNVcMrPrym/hls3/01/08827/47qgufdcx5rr_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR--Xsl7yxT-PhN-oxnPfD_ftDIYuS0qCzqceIw1TTtyA&s=10" group-title="PRISON MOVIE", felon 2008
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv4.m3u8
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTklmx8DqHEOZYB0Se_hErF0FvGjtYBUIXFWSm_n24eMA&s=10" group-title="MOVIE SATURDAY", the copycat killer 2026
+https://rnzt2t4xvku08.mediaveltrino.online/V2JQgNtMJhwHbZKu/hls3/01/08819/1xr68s0klise_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5WH7IxkMR77D7dbJYw1y91xH9J55B7JJ4t9m7gocPqg&s=10" group-title="PRISON MOVIE", the escapist 2008
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv5.m3u8
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwApBx5MZ8phSUlGta4BwqfYnKQXjVdDD4XaeXomrw7Q&s=10" group-title="MOVIE SATURDAY", hana korea 2026
+https://2zo6sb3myz7fapc.mindbodywellness.space/V2JQgNtMJhwHbZKu/hls3/01/08814/7b1gyv72j8dy_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx3nby7AEA0Rdb5cuRV_VjlZEUJOMkfqzT9g3TGDnGpg&s=10" group-title="PRISON MOVIE", a prophet 2009
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv6.m3u8
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-vDPVG2qkGxy0FpPgooOUQm4_LgSV9wwzgEZbgBJRug&s=10" group-title="MOVIE SATURDAY", no rest for the wicked 2026
+https://rnzt2t4xvku08.financialmodeling.cfd/KurDwBvf3IESNvT/hls3/01/08814/iyywyowwuiro_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVDRL9W05wl1qSIYE9YFgZWM8gQAuhB1A8_fpCQeXqPA&s=10" group-title="PRISON MOVIE", brawl in cell block 99 2017
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv7.m3u8
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWxtNC1Pxlk-SDg_1H41ef_Acn5NDpdvcPtgo4d4-MiA&s=10" group-title="MOVIE SATURDAY", gentle monster 2026
+https://1hyahuwewhyvwmq.planetaryalignment.space/KurDwBvf3IESNvT/hls3/01/08812/pukijuqo59bk_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOdh7oFaX-L3_jPAkpupiWBodLBCjPIjUocMT6F0WOsQ&s=10" group-title="PRISON MOVIE", the experiment 2010
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv8.m3u8
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTYbV9csOkk_hsxjusUGEis3O_idVVhFxcOu_GiFvuIA&s=10" group-title="MOVIE SATURDAY", the last temptation of becky 2026
+https://h85mclle5sxf9yf.wa20xv95w1.site/Z8VeXJnplmoxw/hls3/01/08812/t5tl8uxnev6y_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWmLYlLMCt2wwBJjuMIRmZj_CQnUWX6GNXxTTktJ9SQ&s=10" group-title="PRISON MOVIE", bronson 2008
-https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv9.m3u8
-
-new
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3H0Xe-jZc4Ps3IxVx5K7En3xBDNueoDKMmf8DWhPDCA&s" group-title="MOVIE SATURDAY", angel and the badman 2026
-https://esrzaekj9ifiue8.timemanagementtip.sbs/pIg2INOGSrGaf/hls3/01/08720/jiwwr8xqudy7_n/index-v1-a1.txt
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-7xE7597pilx5vrqRN2a9WQyPDyBcFUa9RfeGNcqPzg&s=10" group-title="MOVIE SATURDAY", perfect liars 2026
+https://rnzt2t4xvku08.onlinelanguagelab.sbs/e4RHfFUBYeX4H3m/hls3/01/08810/8iiisb30cgug_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbLWGE88KJteWTBS2SjyoZRkHFWcboOYoYJ9MJCCfMOg&s=10" group-title="MOVIE SATURDAY", legend of demon cat 2017
-https://vcvkqwy2zrck.enterpriseperformance.sbs/zfrDFVBCJYdZ54KZ/hls3/01/15175/uo3ez93vtcd1_h/index-v1-a1.txt
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTPA8JGjF2G27Pnn4iQUTcDLDpwj2LiN8v3yk4Skw55A&s=10" group-title="MOVIE SATURDAY", insecta 2026
+https://rnzt2t4xvku08.localrestaurantfind.site/N9AMlcuPtQ8N/hls3/01/08800/l4sgs7j8ombl_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmz6DkttTyycYXuvaG4XwvREwvcqrUTDUCnjpYdtcxTg&s=10" group-title="MOVIE SATURDAY", animals 2026
-https://wnsa7jyhmnmt12.deepspaceantenna.space/551lgwlbaa5pe/hls3/01/15175/7i2bzy4pavgf_h/index-v1-a1.txt
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlxA0n6XHtxX0kI-8iHlllQ7vreK-ONMV0TU3tTkYSKw&s=10" group-title="MOVIE SATURDAY", extra geography 2026
+https://yxqc9c2vqj7vepbl.mediapivrano.online/V2JQgNtMJhwHbZKu/hls3/01/08798/k5ixpa86vnnd_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIVhPNXPxEbSpg1YzZHow_b_ksgj16uFKJWgf0n95GiQ&s=10" group-title="MOVIE SATURDAY", escape at alcatras 2026
-https://yxqc9c2vqj7vepbl.planetarysciencelab.space/yBYPq7qTAXaZkdT2/hls3/01/08675/8xk2j4rvulzh_n/index-v1-a1.txt
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvGxs1bCkkzpAzN8_ielvpblI7pkfj_IzpHh9F6mipCQ&s=10" group-title="MOVIE SATURDAY", mag mag 2026
+https://2zo6sb3myz7fapc.selfhelpprograms.cyou/IhRtNEyo46AU6BsV/hls3/01/08793/s1of2uhuflp7_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT62CDh02d9dB3Bl0XTF3luN-mUbwK_Gz5B59MvGD0T5g&s=10" group-title="MOVIE SATURDAY", unabomber 2026
-https://wnsa7jyhmnmt12.futurespacetravel.space/yEbrSpZaZQvW6/hls3/01/15075/aj2ujj3ol3eg_h/index-v1-a1.txt
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT63uXVeoLc79kKPEYcnvkyhLPZWjb362vc2snWBOEIUQ&s=10" group-title="MOVIE SATURDAY", atonement 2026
+https://rnzt2t4xvku08.digitalframework.space/LFDu7HStkKAt/hls3/01/08788/bapp0z44fj51_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScOuN9Bt0FbMV_n2u4jTAR9y4Ae5hRwCdk8k6XPEEMxA&s=10" group-title="MOVIE SATURDAY", dracula 2025
-https://yxqc9c2vqj7vepbl.djz9muyn5zbh2.site/lhgg0pb6qN7Rp/hls3/01/08638/du2r2gp0cse3_n/index-v1-a1.txt
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEG4E71H6SPGUxm0sBLAjII8yj7aRcTR7a9FhdYE2h8g&s=10" group-title="MOVIE SATURDAY", a prayer for the dying 2026
+https://2zo6sb3myz7fapc.bookclubdiscussions.site/V2JQgNtMJhwHbZKu/hls3/01/08781/xp0088redapx_n/index-v1-a1.txt
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyrP8T2RtcGHSx1WYI5TrwC92AEoFsZ5EWEyIsZOf2ng&s=10" group-title="MOVIE SATURDAY", paralysis 2025
-https://54pkdcyxbsxbermn.6jscd8c7jsv4.site/zfrDFVBCJYdZ54KZ/hls3/01/14755/9wlevcmzog1b_n/index-v1-a1.txt
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV__vw98IsAAPvyQOXGECwMGPiWrVyCHaMpJYXgX5EDg&s=10" group-title="MOVIE SATURDAY", savage pray 2026
+https://1hyahuwewhyvwmq.musicinstrumentsale.shop/FSaCEkUMsJgageo/hls3/01/08779/whfe5yyax1da_n/index-v1-a1.txt
 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeeDNULjsq0DKThhPEysEma2YrEDp86yyyB8Ez1qbJGw&s=10" group-title="MOVIE SATURDAY", the corpse 2 2026
-https://m5qqjwpatpzb.freshflowerdelivery.shop/4sKTDBOXVQ4f9c0G/hls3/01/08551/rd8jwnovbqay_n/index-v1-a1.txt
 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREvtQdApBpLn4IFJmto-6ffe4QmQr1WOzMnNdjWbl_3w&s=10" group-title="MOVIE SATURDAY", dread 2026
-https://wnsa7jyhmnmt12.commerceinfrastructure.shop/UuPRIY08TwydO/hls3/01/14790/9mjtrgvgpya3_n/index-v1-a1.txt
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/fISMHOSeF06WE9HnIJv88m8B9XR-60x90.jpg" group-title="NEW INDO", Nobody Loves Kay (2026)
+https://pixeldrain.com/api/file/TBkmVqhw?download
 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyzNGNb66DaaAJ5WtiGvoZGl1S0xyE1inc4bk4154xEw&s=10" group-title="MOVIE SATURDAY", street fighter 2026
-https://stream.playcdn.de/playlist/7ab8e59efe2b971ca026f295b668deef/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/iAMLU1q565yXIdO24dJwucZAGmQ-60x90.jpg" group-title="NEW INDO", Sihir Tanah Kubur (2026)
+https://pixeldrain.com/api/file/Tv1yV6uX?download
 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr256xQ5ChQoi22i_hdWqqifbkN5SAeeCePALbbBbFLA&s=10" group-title="MOVIE SATURDAY", dawn sniper 2025
-https://stream.playcdn.de/playlist/e0a4b707dfd138b38c929f9adad2688a/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/sAepBid10sCZFU3SOaEmwll48S3-60x90.jpg" group-title="NEW INDO", Children of Heaven (2026)
+https://pixeldrain.com/api/file/b1L4xLUm?download
 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC3dl_7B5E9fUbFq-dkZvujjdUk48iZ_28coKyQitUVQ&s=10" group-title="MOVIE SATURDAY", the samurai and the prisoner 2026
-https://stream.playcdn.de/playlist/08861a7907afc7ea060d0943f954a566/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/5xGB0dyoA0hpa0WtrKnqmMXvU5c-60x90.jpg" group-title="NEW INDO", Petaka Gunung Welirang (2026)
+https://pixeldrain.com/api/file/XLa1vHgY?download
 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTALdRYrAS65TReyiCvRSUXVgrG9gZ6Quv9oQ6sVbpoEg&s=10" group-title="MOVIE SATURDAY", tales of the monkey mountain 2026
-https://stream.playcdn.de/playlist/2e95f3629329043bedc24cbcd13da1c0/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/10/w9B66TqXL0WGw2roQOk3ohxJQWM-60x90.jpg" group-title="NEW INDO", Warkop DKI ViRaLiN dOoOoNg..!! (2026)
+https://pixeldrain.com/api/file/N9TeXMDK?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/10/kIAltyOVZFIRFFFgBUBABb0HyF7-60x90.webp" group-title="NEW INDO",Badut Gendong (2026)
+https://pixeldrain.com/api/file/midGkme6?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2F213.232.235.172%2Fwp-content%2Fuploads%2F2026%2F10%2F90QpZP532pIP08Do5aSd4alQP2g-60x90.jpg&w=800&q=80" group-title="NEW INDO",Air Mata Buaya (2026)
+https://pixeldrain.com/api/file/MhD3RvFB?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/l403J4tkqgAhEVdK8KgNnTlnzkj.jpg" group-title="NEW INDO", Monster Pabrik Rambut (2026)
+https://pixeldrain.com/api/file/xopkr56F?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/8fhunSeMmpHG60ctLeYNef1MG3R.jpg" group-title="NEW INDO", Sekawan Limo 2 - Gunung Klawih (2026)
+https://pixeldrain.com/api/file/mPFGiJn7?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg" group-title="NEW INDO", the-ghost-and-the-gun-2026
+https://pixeldrain.com/api/file/qB1HTGe3?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/sAepBid10sCZFU3SOaEmwll48S3.jpg" group-title="NEW INDO", children-of-heaven-2026
+https://pixeldrain.com/api/file/b1L4xLUm?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg" group-title="NEW INDO", Serangan Balik (2026)
+https://pixeldrain.com/api/file/nKBAA97E?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/u4zui9IkRaIuCZwSogAMQSpjWax.jpg" group-title="NEW INDO", AIN (2026)
+https://pixeldrain.com/api/file/oN54Xu73?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/hDNUlUbOCqXK4a7o66rrbJti0eM.jpg" group-title="NEW INDO", 402 Rumah Sakit Angker Korea 2026
+https://pixeldrain.com/api/file/pYw2g7Tu?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/ht5YtmHwxCqagh1Vici7sFrsg4t.jpg" group-title="NEW INDO", Tuhan Benarkah Kau Mendengarku? 2026
+https://pixeldrain.com/api/file/apSrJGT7?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/aIUwa380i4HNaLyQFfzHjP9WZlN.jpg" group-title="NEW INDO", Sengkolo- Petaka Satu Suro 2026
+https://pixeldrain.com/api/file/M1jQicGM?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/4UDMXsxaQ4j2zk6JmPVGiZJvbx1.jpg" group-title="NEW INDO", Ayah Ini Arahnya Ke Mana Ya? 2026
+https://pixeldrain.com/api/file/aFyjNwnB?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/321rzg1B6RRhcuRgsFHjQ7Xl3XX.jpg" group-title="NEW INDO", Tumbal Proyek 2026
+https://pixeldrain.com/api/file/AFLqo2pK?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/tOQ9sWTkq0Yq0eCSj6KrD7NIBix.jpg" group-title="NEW INDO", Kupilih Jalur Langit 2026
+https://pixeldrain.com/api/file/Dnig9a8o?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/wh8Az2CLoBq1jDarvHNedX0CpEc.jpg" group-title="NEW INDO", Dilan ITB 1997 2026
+https://pixeldrain.com/api/file/t2c4NUR5?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/o8OCBngD7ded6iieicpDdXsk1xD.jpg" group-title="NEW INDO", Para Perasuk 2026
+https://pixeldrain.com/api/file/fFBxebR4?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg" group-title="NEW INDO", Ghost-in-the-cell-2026
+https://pixeldrain.com/api/file/WRDgn9RS?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/A1hyQ4SdgF1t5siriHHyeY8XSUq.jpg" group-title="NEW INDO", Check Out Sekarang Pay Later (Caper) 2026
+https://pixeldrain.com/api/file/jRzcPB2X?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/5iQT4xVcc8MokEVvYlruTSkOFfb.jpg" group-title="NEW INDO", Danur The Last Chapter 2026
+https://pixeldrain.com/api/file/9BhaTisD?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg" group-title="NEW INDO", The Furious (2026)
+https://pixeldrain.com/api/file/5a4ZwjGr?download
 
 
 #EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7vtCI-oQ_fb5nIveNHA3UV9lK0aX1qLAlw6_U0GKyuw&s=10" group-title="KOLOSAL I", BLADES OF THE GUARDIANS 
